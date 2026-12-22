@@ -89,6 +89,7 @@ h2{font-family:'Fraunces',serif;font-weight:300;font-size:26px;color:var(--text)
 .pill-opp{background:#EEEDF0;color:#4A4860;}
 .info-block{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:18px 20px;margin-bottom:10px;}
 .info-block h4{font-size:14px;font-weight:600;color:var(--text);margin-bottom:6px;}
+.info-block a{color:var(--accent);}
 .info-block p{font-size:13px;color:var(--text-secondary);line-height:1.65;}
 .party-row{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:16px 20px;margin-bottom:8px;display:flex;align-items:flex-start;gap:14px;}
 .party-swatch{width:12px;height:36px;border-radius:4px;flex-shrink:0;margin-top:2px;}
@@ -212,21 +213,21 @@ h2[tabindex="-1"]:focus{outline:none;}
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <div class="hero">
-  <div class="hero-eyebrow">7 November 2026 · New Zealand General Election<span id="electionCountdown"></span></div>
+  <div class="hero-eyebrow">2026 New Zealand General Election · After the vote</div>
   <h1>Know your <em>vote.</em></h1>
-  <p class="hero-sub">A plain-English, non-partisan guide to the parties, their policies, and how Parliament works, so you can make up your own mind.</p>
+  <p class="hero-sub">A plain-English, non-partisan guide to what the parties promised in 2026, how Parliament works, and what happens next.</p>
   <div class="hero-meta">
     <span class="hero-badge">7 parties covered</span>
     <span class="hero-badge">Sourced from official party websites only</span>
   </div>
-  <a class="hero-cta" href="https://vote.nz/" target="_blank" rel="noopener">Find out where and when to vote ↗</a>
+  <a class="hero-cta" href="https://electionresults.govt.nz/" target="_blank" rel="noopener">See the official results ↗</a>
 </div>
 <nav class="nav-wrap" aria-label="Site navigation">
   <div class="nav-inner">
     <button class="nav-brand" data-tab="home">Know your <em>vote</em>.</button>
   </div>
   <div class="subnav" id="subnav" aria-label="Jump to section">
-    <button class="subnav-item" data-tab="parliament">Current Parliament</button>
+    <button class="subnav-item" data-tab="parliament">Parliament</button>
     <button class="subnav-item" data-tab="parties">The Parties</button>
     <button class="subnav-item" data-tab="issue">By Issue</button>
     <button class="subnav-item" data-tab="coalitions">Coalitions</button>
@@ -239,17 +240,15 @@ h2[tabindex="-1"]:focus{outline:none;}
 <!-- HOME -->
 <div class="tab-content active" id="tab-home">
 <div class="container">
-  <h2 tabindex="-1">Everything you need to vote informed</h2>
-  <p class="lead">One stop for the facts, the parties, and the policies. Pick where you want to start.</p>
+  <h2 tabindex="-1">What was promised, and what happens next</h2>
+  <p class="lead">The 2026 election is over. Here is what each party campaigned on, how Parliament works, and how a government gets formed.</p>
   <div class="info-block" style="margin-bottom:20px;">
-    <h4>Key dates</h4>
-    <p><strong>Parliament dissolved:</strong> 1 October 2026<br>
-    <strong>Overseas voting starts:</strong> 21 October 2026<br>
-    <strong>Enrolment closed:</strong> 25 October 2026. There is no enrolling on election day.<br>
-    <strong>Advance voting:</strong> open from 26 October 2026<br>
-    <strong>Election day:</strong> Saturday 7 November 2026, voting places open 9.00am to 7.00pm<br>
-    <strong>Official results declared:</strong> 27 November 2026<br>
-    Timetable set by the Electoral Commission. Find voting places and opening hours at <a href="https://vote.nz/" target="_blank" rel="noopener">vote.nz</a>.</p>
+    <h4>Where things stand</h4>
+    <p><strong>Election day:</strong> Saturday 7 November 2026<br>
+    <strong>Official results declared:</strong> 27 November 2026, by the Electoral Commission<br>
+    <strong>Coalition negotiations:</strong> underway<br>
+    <strong>Coming next:</strong> once a coalition agreement is published, this site will track each of the new government's commitments, with a source for every status.<br>
+    Official results are at <a href="https://electionresults.govt.nz/" target="_blank" rel="noopener">electionresults.govt.nz</a>.</p>
   </div>
   <div class="hub-grid" id="hubGrid"></div>
 </div>
@@ -258,18 +257,18 @@ h2[tabindex="-1"]:focus{outline:none;}
 <!-- PARLIAMENT -->
 <div class="tab-content" id="tab-parliament">
 <div class="container">
-  <h2 tabindex="-1">The current Parliament</h2>
-  <p class="lead">Objective facts about the 54th New Zealand Parliament, elected 14 October 2023. Source: parliament.nz and Electoral Commission NZ.</p>
+  <h2 tabindex="-1">The previous Parliament (2023–2026)</h2>
+  <p class="lead">Objective facts about the 54th New Zealand Parliament, elected 14 October 2023 and dissolved 1 October 2026. This page will be updated for the 55th Parliament, elected on 7 November 2026. Source: parliament.nz and Electoral Commission NZ.</p>
   <div class="fact-grid">
     <div class="fact-card"><div class="fact-label">Total MPs</div><div class="fact-value">123</div><div class="fact-sub">Normally 120. A 2-seat overhang exists because Te Pāti Māori won more electorate seats than their party vote entitled them to, plus 1 extra seat from National's December 2023 Port Waikato by-election win</div></div>
-    <div class="fact-card"><div class="fact-label">Seats to govern</div><div class="fact-value">62</div><div class="fact-sub">A simple majority in the current 123-seat Parliament</div></div>
+    <div class="fact-card"><div class="fact-label">Seats to govern</div><div class="fact-value">62</div><div class="fact-sub">A simple majority in that 123-seat Parliament</div></div>
     <div class="fact-card"><div class="fact-label">Electorate seats</div><div class="fact-value">72</div><div class="fact-sub">65 general electorates + 7 Māori electorates, each won by whichever candidate gets the most votes</div></div>
     <div class="fact-card"><div class="fact-label">List seats</div><div class="fact-value">51</div><div class="fact-sub">Allocated proportionally so each party's total seat share matches their party vote percentage</div></div>
   </div>
 
-  <div class="section-label">Who is governing right now?</div>
+  <div class="section-label">Who governed from 2023 to 2026?</div>
   <div class="info-grid">
-  <div class="info-block"><h4>The current government: National, ACT and NZ First</h4><p>New Zealand is governed by a three-party coalition elected in October 2023. <strong>National</strong> leads the coalition with Christopher Luxon as Prime Minister. <strong>ACT</strong>'s David Seymour is Deputy Prime Minister. <strong>NZ First</strong>'s Winston Peters holds several senior portfolios. Together the three parties hold <strong>68 of 123 seats</strong>, a working majority of 6 seats.</p></div>
+  <div class="info-block"><h4>The 2023–2026 government: National, ACT and NZ First</h4><p>New Zealand is governed by a three-party coalition elected in October 2023. <strong>National</strong> leads the coalition with Christopher Luxon as Prime Minister. <strong>ACT</strong>'s David Seymour is Deputy Prime Minister. <strong>NZ First</strong>'s Winston Peters holds several senior portfolios. Together the three parties hold <strong>68 of 123 seats</strong>, a working majority of 6 seats.</p></div>
   <div class="info-block"><h4>The opposition</h4><p><strong>Labour</strong> is the main opposition party, led by Chris Hipkins. <strong>The Green Party</strong> (co-led by Chlöe Swarbrick and Marama Davidson) and <strong>Te Pāti Māori</strong> (co-led by Rawiri Waititi and Debbie Ngarewa-Packer) also sit in opposition. Together they hold <strong>55 of 123 seats</strong>. <strong>The Opportunity Party (TOP)</strong> is not currently in Parliament.</p></div>
   </div>
 
@@ -289,7 +288,7 @@ h2[tabindex="-1"]:focus{outline:none;}
   <div class="info-block"><h4>What does your party vote actually do?</h4><p>Your party vote determines the percentage of Parliament each party receives. If a party wins 30% of party votes, they get roughly 30% of the 120 seats (about 36 seats). Even if your local electorate candidate loses, your party vote still counts toward that party's national total.</p></div>
   <div class="info-block"><h4>The 5% threshold</h4><p>A party must win either <strong>5% of the party vote</strong>, or at least <strong>one electorate seat</strong>, to enter Parliament. Parties that don't clear this threshold receive no seats, even if they received hundreds of thousands of votes. This is why smaller parties often campaign hard in specific electorates. ACT in Epsom is a well-known example.</p></div>
   <div class="info-block"><h4>What is an overhang seat?</h4><p>If a party wins more electorate seats than their party vote entitles them to, Parliament temporarily expands to accommodate them. In 2023, Te Pāti Māori won 6 electorate seats but only 3.1% of the party vote (which would entitle them to ~4 seats). This created a 2-seat overhang, giving Parliament 122 seats instead of 120. A further seat was added in December 2023 when National won the Port Waikato by-election, bringing the total to 123.</p></div>
-  <div class="info-block"><h4>Why do parties need to form coalitions?</h4><p>Because MMP produces proportional results, no single party usually wins a majority on its own. Parties must negotiate coalition agreements after the election, combining their seats to reach a majority. The current government (National 49 + ACT 11 + NZ First 8 = 68 seats) is a typical example of how this works in practice.</p></div>
+  <div class="info-block"><h4>Why do parties need to form coalitions?</h4><p>Because MMP produces proportional results, no single party usually wins a majority on its own. Parties must negotiate coalition agreements after the election, combining their seats to reach a majority. The 2023–2026 government (National 49 + ACT 11 + NZ First 8 = 68 seats) is a typical example of how this works in practice.</p></div>
   </div>
   <p class="footer-note">Source: parliament.nz · Electoral Commission NZ · 2023 official results. The 54th Parliament dissolved on 1 October 2026 ahead of the 7 November 2026 election.</p>
 </div>
@@ -299,7 +298,7 @@ h2[tabindex="-1"]:focus{outline:none;}
 <div class="tab-content" id="tab-parties">
 <div class="container">
   <h2 tabindex="-1">The seven parties</h2>
-  <p class="lead">Every party with a realistic chance of entering Parliament at the 7 November 2026 election. Click any party's website link to read their policies directly from the source.</p>
+  <p class="lead">The seven parties as they stood at the 7 November 2026 election. Click any party's website link to read their policies directly from the source.</p>
   <div id="partyList"></div>
   <p class="footer-note">New Zealand uses MMP (Mixed Member Proportional) voting. Parties need 5% of the party vote OR at least one electorate seat to enter Parliament. The 54th Parliament dissolved on 1 October 2026.</p>
 </div>
@@ -309,8 +308,8 @@ h2[tabindex="-1"]:focus{outline:none;}
 <div class="tab-content" id="tab-issue">
 <div class="container">
   <h2 tabindex="-1">Compare by issue</h2>
-  <p class="lead">Pick a topic to see every party's announced policy on it, side by side, sourced from each party's own website.</p>
-  <p class="poll-note" style="margin-bottom:20px;">These are campaign promises, not law. <button class="inline-link" data-tab="after">See what a policy actually has to survive to become real →</button></p>
+  <p class="lead">Pick a topic to see what every party promised on it at the 2026 election, side by side, sourced from each party's own website.</p>
+  <p class="poll-note" style="margin-bottom:20px;">These were campaign promises, not law. <button class="inline-link" data-tab="after">See what a policy actually has to survive to become real →</button></p>
   <div class="filter-bar" id="issueTopicBar"></div>
   <div id="issueOut"></div>
 </div>
@@ -335,7 +334,7 @@ h2[tabindex="-1"]:focus{outline:none;}
     <div class="calc-total" id="calcTotal" aria-live="polite"></div>
     <p class="calc-fine">Tick "Electorate" if the party wins at least one electorate seat; that lets it into Parliament below 5%. Seats are shared out with the Sainte-Laguë method used in New Zealand, across 120 seats, among parties with at least 5% of the party vote or an electorate seat. It doesn't model overhang seats, which can add a seat or two (as in 2023).</p>
   </div>
-  <div class="section-label" style="margin-top:28px">The current Parliament (2023 result)</div>
+  <div class="section-label" style="margin-top:28px">The previous Parliament (2023 result)</div>
   <div class="coal-grid" id="coalGrid"></div>
   <div class="info-block" style="margin-top:20px"><h4>Full coalition vs. confidence and supply</h4><p>Parties that agree to govern together typically choose one of two arrangements. A <strong>full coalition</strong> gives the smaller party seats in Cabinet and binds it to collective responsibility for government decisions generally. <strong>Confidence and supply</strong> is looser: the smaller party agrees to support the government on confidence votes and budget bills, but can vote independently on everything else. The exact mix used by any government is set out in its coalition agreement, published after negotiations conclude.</p></div>
   <p class="poll-note">Seat and vote-share figures are the official 2023 general election result (parliament.nz, Electoral Commission NZ): the composition of the 54th Parliament, not a projection of the 7 November 2026 result. This page deliberately doesn't publish or model opinion polling: polls carry real margins of error, can shift quickly, and the actual coalition arithmetic after the election depends on the real result.</p>
@@ -346,20 +345,20 @@ h2[tabindex="-1"]:focus{outline:none;}
 <div class="tab-content" id="tab-after">
 <div class="container">
   <h2 tabindex="-1">From your vote to the law</h2>
-  <p class="lead">Every policy on this site is a campaign promise, not law. Here's the process one actually has to survive to become a real, working piece of legislation.</p>
+  <p class="lead">Every policy in the 2026 campaign archive is a promise, not law. Here's the process one actually has to survive to become a real, working piece of legislation.</p>
   <div class="info-block"><h4>Step 1: Your vote decides who's in Parliament</h4><p>Your party vote determines how many seats each party wins, and under MMP a single party almost never wins a majority outright. See <button class="inline-link" data-tab="parliament">Current Parliament</button> for exactly how that works.</p></div>
   <div class="info-block"><h4>Step 2: Coalition talks decide what actually gets pursued</h4><p>When no party has a majority, the parties that can combine to reach a majority (61 of 120 seats, or more if there are overhang seats) negotiate a coalition or confidence-and-supply agreement. Individual policies get traded in that process (kept, watered down, or dropped entirely) and the resulting coalition agreement, not any single party's manifesto, becomes the government's actual work programme. Try the seat calculator on <button class="inline-link" data-tab="coalitions">Coalitions</button> to see how vote shares become seats.</p></div>
   <div class="info-block"><h4>Step 3: It still has to pass through Parliament as a bill</h4><p>A policy that survives coalition talks still has to be introduced as a bill, go through a select committee where the public can make submissions, be debated, and be voted on. It can be amended significantly, or fail to pass, even with government backing, particularly where a support party has agreed only to "confidence and supply" rather than a full coalition.</p></div>
-  <div class="info-block"><h4>What's more likely to actually happen?</h4><p>Not all commitments carry equal weight. Some parties label a specific policy a coalition "bottom line", something they say they won't govern without. This site lists only what each party promises to do next, not what a government has already done. For the current government's record, see <button class="inline-link" data-tab="parliament">Current Parliament</button>.</p></div>
+  <div class="info-block"><h4>What's more likely to actually happen?</h4><p>Not all commitments carry equal weight. Some parties label a specific policy a coalition "bottom line", something they say they won't govern without. This site lists only what each party promises to do next, not what a government has already done. For the 2023–2026 government's record, see <button class="inline-link" data-tab="parliament">Current Parliament</button>.</p></div>
 </div>
 </div>
 
 <!-- POLICIES -->
 <div class="tab-content" id="tab-policies">
 <div class="container">
-  <h2 tabindex="-1">All policies</h2>
-  <p class="lead">Sourced directly from official party websites and press releases, 2025–2026 only.</p>
-  <p class="poll-note" style="margin-bottom:20px;">These are campaign promises, not law. <button class="inline-link" data-tab="after">See what a policy actually has to survive to become real →</button></p>
+  <h2 tabindex="-1">All 2026 campaign policies</h2>
+  <p class="lead">What each party promised at the 2026 election, sourced directly from official party websites and press releases. Kept as an archive.</p>
+  <p class="poll-note" style="margin-bottom:20px;">These were campaign promises, not law. <button class="inline-link" data-tab="after">See what a policy actually has to survive to become real →</button></p>
   <div class="pol-tools">
     <input type="search" id="polSearch" class="pol-search" placeholder="Search, e.g. KiwiSaver, rent, GP visits" aria-label="Search policies" autocomplete="off">
   </div>
@@ -367,7 +366,7 @@ h2[tabindex="-1"]:focus{outline:none;}
   <div class="pol-count" id="polCount" aria-live="polite"></div>
   <div class="jump-nav" id="jumpNav"></div>
   <div id="polOut"></div>
-  <p class="footer-note">Sources: national.org.nz · labour.org.nz · act.org.nz · greens.org.nz · nzfirst.nz · maoriparty.org.nz · opportunity.org.nz · 2025–2026 announcements only · Updated as parties release new policy. See <button class="inline-link" data-tab="parties">The Parties</button> for when each party's policies were last individually verified.</p>
+  <p class="footer-note">Sources: national.org.nz · labour.org.nz · act.org.nz · greens.org.nz · nzfirst.nz · maoriparty.org.nz · opportunity.org.nz · 2025–2026 announcements only · Final update 5 November 2026; kept as an archive. See <button class="inline-link" data-tab="parties">The Parties</button> for when each party's policies were last individually verified.</p>
 </div>
 </div>
 
@@ -389,22 +388,22 @@ const PFG={National:'#1E4A8C',Labour:'#C0392B',ACT:'#2D6A1F',Greens:'#1D9E75',NZ
 const TOPICS={all:'All topics',tax:'Tax & cost of living',economy:'Economy & jobs',transport:'Transport & infrastructure',housing:'Housing',energy:'Energy',healthcare:'Healthcare',education:'Education',environment:'Environment',treaty:'Te Ao Māori',governance:'Governance',laworder:'Law & order',foreign:'Foreign affairs & defence',migration:'Immigration'};
 
 const PARTIES=[
-  {key:'National',leader:'Christopher Luxon',role:'Prime Minister · Currently governing',url:'https://www.national.org.nz',verified:'2026-10-27'},
-  {key:'Labour',leader:'Chris Hipkins',role:'Leader of the Opposition',url:'https://www.labour.org.nz',verified:'2026-10-27'},
-  {key:'ACT',leader:'David Seymour',role:'Deputy Prime Minister · Currently governing (coalition partner)',url:'https://www.act.org.nz',verified:'2026-10-27'},
-  {key:'Greens',label:'Green Party',leader:'Chlöe Swarbrick & Marama Davidson',role:'Opposition',url:'https://www.greens.org.nz',verified:'2026-10-27'},
-  {key:'NZFirst',label:'NZ First',leader:'Winston Peters',role:'Currently governing (coalition partner)',url:'https://www.nzfirst.nz',verified:'2026-10-27'},
-  {key:'TPM',label:'<span lang="mi">Te Pāti Māori</span>',leader:'Rawiri Waititi & Debbie Ngarewa-Packer',role:'Opposition',url:'https://www.maoriparty.org.nz',verified:'2026-10-27'},
-  {key:'TOP',label:'The Opportunity Party (TOP)',leader:"Qiulae 'Q' Wong",role:'Not currently in Parliament',url:'https://www.opportunity.org.nz',verified:'2026-10-27'},
+  {key:'National',leader:'Christopher Luxon',role:'Led the 2023–2026 government',url:'https://www.national.org.nz',verified:'2026-11-05'},
+  {key:'Labour',leader:'Chris Hipkins',role:'Main opposition party, 2023–2026',url:'https://www.labour.org.nz',verified:'2026-11-05'},
+  {key:'ACT',leader:'David Seymour',role:'Coalition partner in the 2023–2026 government',url:'https://www.act.org.nz',verified:'2026-11-05'},
+  {key:'Greens',label:'Green Party',leader:'Chlöe Swarbrick & Marama Davidson',role:'Opposition, 2023–2026',url:'https://www.greens.org.nz',verified:'2026-10-27'},
+  {key:'NZFirst',label:'NZ First',leader:'Winston Peters',role:'Coalition partner in the 2023–2026 government',url:'https://www.nzfirst.nz',verified:'2026-10-27'},
+  {key:'TPM',label:'<span lang="mi">Te Pāti Māori</span>',leader:'Rawiri Waititi & Debbie Ngarewa-Packer',role:'Opposition, 2023–2026',url:'https://www.maoriparty.org.nz',verified:'2026-10-27'},
+  {key:'TOP',label:'The Opportunity Party (TOP)',leader:"Qiulae 'Q' Wong",role:'Not in Parliament, 2023–2026',url:'https://www.opportunity.org.nz',verified:'2026-10-27'},
 ];
 
 const SECTIONS=[
-  {tab:'parliament',title:'Current Parliament',desc:"Objective facts about the 54th Parliament: who's governing, how MMP works, and the 2023 result."},
-  {tab:'parties',title:'The Parties',desc:'All 7 parties with a realistic shot at Parliament, and direct links to their official websites.'},
-  {tab:'issue',title:'By Issue',desc:"Pick a topic, such as tax, housing or health, and see every party's stance on it side by side."},
+  {tab:'parliament',title:'Parliament',desc:"Objective facts about the 54th Parliament (2023–2026), how MMP works, and the 2023 result."},
+  {tab:'parties',title:'The Parties',desc:'The 7 parties covered at the 2026 election, with direct links to their official websites.'},
+  {tab:'issue',title:'By Issue',desc:"See what every party promised on a topic, such as tax, housing or health, side by side."},
   {tab:'coalitions',title:'Coalitions',desc:'How coalition-building works under MMP, with a calculator that turns any vote shares into seats.'},
   {tab:'after',title:'After You Vote',desc:'Why a policy is a promise, not law, and what it actually has to survive to become one.'},
-  {tab:'policies',title:'All Policies',desc:'Every sourced policy from every party, with a plain-English explanation on demand.'},
+  {tab:'policies',title:'All Policies',desc:'Every party\'s 2026 campaign policies, kept as an archive, with a plain-English explanation on demand.'},
 ];
 
 const SEATS=[
@@ -457,6 +456,8 @@ const POLICIES=[
   {p:"National",t:"housing",title:"Plan for retirement: seniors housing, granny flats, 0800 Seniors line",detail:"Ring-fence at least 20 per cent of places in the Housing Flexible Fund for seniors' housing; expand National's granny flat rules and apply them to tiny homes; set up a free 0800 Seniors helpline; and review the Enduring Powers of Attorney framework to better protect seniors from financial exploitation. Announced 22 October 2026.",src:"national.org.nz",url:"https://www.national.org.nz/policies/retirement",analogy:"Setting aside a share of government-backed affordable housing for older people, making small extra homes on a family section easier to build, and a free phone line for seniors."},
   {p:"National",t:"governance",title:"Plan for Kiwi kids: ban under-16s from social media",detail:"Ban under-16s from social media; keep the ban on phones in schools; and continue an hour a day of reading, writing and maths while expanding the Maths Acceleration Programme. Other parts of the plan are listed separately. Announced 21 October 2026.",src:"national.org.nz",url:"https://www.national.org.nz/policies/kiwi-kids",analogy:"An age limit for social media accounts, alongside keeping phones out of classrooms."},
   {p:"National",t:"education",title:"Plan for parents: financial literacy in schools, easier child bank accounts",detail:"Make financial literacy part of the school curriculum, and amend anti-money-laundering law to make it easier to open a bank account for a child. Announced 24 October 2026.",src:"national.org.nz",url:"https://www.national.org.nz/policies/plan-for-parents",analogy:"Teaching money skills at school, and less paperwork for parents opening a child's first bank account."},
+  {p:"National",t:"environment",title:"Bluegreen environment plan: Predator Free 2050, coast clean-up fund, flood map",detail:"Support Predator Free 2050, back catchment groups, double QEII baseline funding and boost pest management; establish a Coast and Ocean Clean-Up Fund and increase protections for the Hauraki Gulf and the Exclusive Economic Zone; back renewable energy generation and household renewable energy, a national flood map and council adaptation plans; and modernise conservation, waste, environmental reporting and resource management regimes.",src:"national.org.nz",url:"https://www.national.org.nz/policies/bluegreen-policy",analogy:"National's overall environment plan: pest control and conservation funding, a fund to clean up coasts, and a national map of flood risk."},
+  {p:"National",t:"economy",title:"Forestry and wood processing: double value-added timber exports by 2034",detail:"Double value-added timber exports by 2034; lead wood trade missions into India, Asia, the US and the Gulf; roll out NZ Pine from early 2027; make no changes to key forestry settings next term; double Trades Academy places to 20,000 by 2030, expand Youth Guarantee places by 1,000 a year and introduce a Food and Fibre Systems subject for Years 12 and 13 from 2029; set national standards and direction for forestry; create regional wildfire readiness plans; complete the National Pest Management Plan for wilding conifers; consider timber options at the pre-design stage of new government buildings; and ring-fence $15 million towards a $30 million capital raise for New Zealand's first BioFactory in Rotorua, conditional on a further $15 million from private investors.",src:"national.org.nz",url:"https://www.national.org.nz/policies/forestry",analogy:"Processing more logs into finished wood products here instead of exporting them raw, and training more young people for the industry."},
 
   // LABOUR — sourced from labour.org.nz
   {p:"Labour",t:"tax",title:"Capital gains tax: 28% on investment property profits",detail:"A targeted 28% tax on profits from selling investment and commercial property after 1 July 2027. Excludes the family home, farms, KiwiSaver, shares, businesses, and inheritances. Nine in ten New Zealanders will not pay it. Every dollar raised is ring-fenced for healthcare.",src:"labour.org.nz",url:"https://www.labour.org.nz/capitalgainstax",analogy:"If you bought an investment property for $500,000 and sold it later for $700,000, you would pay 28% on the $200,000 gain, similar to how income tax applies to wages. Your own home, farms, shares and KiwiSaver are excluded. Labour says every dollar raised is ring-fenced for healthcare."},
@@ -515,6 +516,8 @@ const POLICIES=[
   {p:"Labour",t:"healthcare",title:"Disability: end annual benefit renewals, accessible Kāinga Ora homes",detail:"End annual benefit renewals for people with verified permanent disabilities; require at least 25% of new Kāinga Ora builds to be accessible; define reasonable accommodation in the Human Rights Act; and progress incorporating the UN Convention on the Rights of Persons with Disabilities into law. Repealing the disability support services law is listed separately.",src:"labour.org.nz",url:"https://www.labour.org.nz/disability",analogy:"People whose disability won't change would no longer have to re-prove it every year to keep their benefit."},
   {p:"Labour",t:"education",title:"Early childhood education: pay parity, ratios, oversight",detail:"Work towards pay parity for early childhood teachers; stronger teacher-to-child ratios and smaller group sizes; unannounced checks and clearer financial reporting for centres; and restore network planning for where new centres open.",src:"labour.org.nz",url:"https://www.labour.org.nz/early-childhood-education",analogy:"Paying preschool teachers on a par with school teachers and having fewer children per adult."},
   {p:"Labour",t:"foreign",title:"Foreign affairs: aid towards 0.7% of GNI, autonomous weapons, war-powers scrutiny",detail:"Progressively increase overseas development assistance towards 0.7% of GNI as fiscal conditions allow; advocate for an International Court of Justice advisory opinion on lethal fully autonomous weapons; establish parliamentary scrutiny if New Zealand joins armed conflicts; and adopt the updated WHO health regulations. Labour's commitments on Palestine and Israel are listed separately.",src:"labour.org.nz",url:"https://www.labour.org.nz/foreign-affairs",analogy:"More overseas aid as the budget allows, and requiring Parliament to scrutinise any decision to join a war."},
+  {p:"Labour",t:"housing",title:"Making renting better: ban no-cause evictions, longer notice",detail:"Ban no-cause evictions, so landlords must give a reason to end a tenancy; give 63 days' notice when a landlord or their family wants to move in, and 90 days for sale, renovation or a change of use; keep rent increases limited to once every 12 months and enforce the rule; introduce a duty of care for landlords to keep rentals safe and fix serious hazards; require proper curtains or blinds under the Healthy Homes Standards; stop insurers requiring routine rental inspections more often than every six months; set clear rules for property managers; require landlords, including Kāinga Ora, to act on serious anti-social behaviour; and strengthen oversight of boarding houses.",src:"labour.org.nz",url:"https://www.labour.org.nz/renting-better",analogy:"Tenants who pay the rent and look after the home couldn't be asked to leave without a reason, and would get more warning when they are."},
+  {p:"Labour",t:"tax",title:"Cracking down on unfair charges: loyalty pricing, deal roll-offs, fake discounts",detail:"Stop phone and insurance companies charging longstanding customers more than new customers for the same service without good reason, and ban unfair exit fees, excessive notice periods and unclear automatic renewals. Stop power and phone companies automatically moving customers onto unjustifiably expensive plans when introductory deals end, and require them to say clearly what customers will pay and whether a cheaper equivalent plan exists. Make fake discounts a specific offence under the Fair Trading Act, with advertised discounts based on the lowest price charged in the previous 30 days. Labour's ban on hidden fees and price gouging is listed separately.",src:"labour.org.nz",url:"https://www.labour.org.nz/fair-charges-on-bills",analogy:"If you've been with your phone or insurance company for years, you couldn't be charged more than a new customer just because you're unlikely to leave."},
 
   // ACT — sourced from act.org.nz
   {p:"ACT",t:"governance",title:"Radically smaller government: fewer departments, fewer ministers",detail:"Reduce from 43 departments, 78 ministerial portfolios and 28 ministers to 19 coherent departments and 18 ministers. Benchmarked against Norway, which runs a similar population with 20 ministers across 17 ministries. ACT would remove the Public Service Commission and let ministers appoint department chief executives for a fixed term, renewable once and removable for non-performance or policy misalignment, while retaining public-service employment protections; operational independence would stay protected by law for Police, the NZSIS and the NZDF. ACT Leader David Seymour: \"New Zealand needs a smaller, more efficient government if we are going to balance the books, lift wages, restore trust in democracy, and unlock potential.\"",src:"act.org.nz",url:"https://www.act.org.nz/affordable-government",analogy:"Like a company merging overlapping teams so each has one clear manager. ACT argues fewer departments and ministers would make it clearer who is responsible for results, and cost less to run."},
@@ -738,16 +741,6 @@ function buildHemicycle(seats,total){
     const verified=p.verified?`<div class="party-verified">Policies verified against source: ${fmtDate(p.verified)}</div>`:`<div class="party-verified party-verified-pending">Not yet independently re-verified this cycle</div>`;
     return `<div class="party-row" data-p="${p.key}"><div class="party-swatch" style="background:${PC[p.key]}"></div><div class="party-info"><div class="party-top"><div class="party-name">${p.label||PLhtml(p.key)}</div><a class="party-link" href="${p.url}" target="_blank" rel="noopener">Visit website ↗</a></div><div class="party-meta-text">${p.leader} · ${p.role}</div><a class="party-policies" href="#policies/${p.key}">See their policies →</a>${verified}</div></div>`;
   }).join('');
-})();
-
-(function(){
-  const el=document.getElementById('electionCountdown');
-  if(!el)return;
-  const election=new Date('2026-11-07T00:00:00+13:00');
-  const days=Math.ceil((election-new Date())/86400000);
-  if(days>0)el.textContent=' · '+days+' day'+(days===1?'':'s')+' to go';
-  else if(days===0)el.textContent=' · Today is Election Day';
-  else el.textContent=' · Election day has passed';
 })();
 
 // By Issue
